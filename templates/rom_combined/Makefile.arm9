@@ -77,7 +77,7 @@ ifneq ($(GFXDIRS),)
     INCLUDEDIRS	+= $(addprefix $(BUILDDIR)/,$(GFXDIRS))
 endif
 ifneq ($(AUDIODIRS),)
-    SOURCES_AUDIO	:= $(shell find -L $(AUDIODIRS) -regex '.*\.\(it\|mod\|s3m\|wav\|xm\)')
+    SOURCES_AUDIO	:= $(shell find -L $(AUDIODIRS) \( -name "*.it" -o -name "*.mod" -o -name "*.s3m" -o -name "*.wav" -o -name "*.xm" \))
     ifneq ($(SOURCES_AUDIO),)
         INCLUDEDIRS	+= $(SOUNDBANKDIR)
     endif
