@@ -15,7 +15,7 @@ This fork adds support for building BlocksDS on macOS High Sierra using MacPorts
 
 ### Installation
 
-    git clone --recurse-submodules -b macos-high-sierra https://github.com
+    git clone --recurse-submodules -b macos-high-sierra https://github.com/FryGuyFlies/blocksds-sdk.git
     cd blocksds-sdk
     ./scripts/setup_macos_high_sierra.sh
 
